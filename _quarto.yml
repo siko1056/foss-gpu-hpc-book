@@ -1,0 +1,23 @@
+project:
+  type: book
+
+book:
+  title: "FOSS GPU HPC Book"
+  author: "Kai Torben OHLHUS"
+  date: "2026-12-06"
+  cover-image: cover.png
+  chapters:
+    - index.qmd
+    - intro.qmd
+    - summary.qmd
+    - references.qmd
+
+bibliography: references.bib
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+  pdf:
+    documentclass: scrreprt
